@@ -1,0 +1,21 @@
+#include<stdio.h>
+//指针两数交换
+
+void swap(int *pa, int *pb);
+
+int main() {
+	int a = 6;
+	int b = 5;
+	swap(&a, &b);
+	printf("a=%d, b=%d\n", a, b);
+	
+	return 0;
+}
+
+
+void swap(int *pa, int *pb) {
+	int t = *pa;
+	*pa = *pb;
+	*pb = t;
+	printf("pa=%d, pb=%d\n", *pa, *pb);
+}
